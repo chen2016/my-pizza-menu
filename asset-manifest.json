@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/my-pizza-menu/static/css/main.bdbed336.css",
-    "main.js": "/my-pizza-menu/static/js/main.3ef30fed.js",
+    "main.js": "/my-pizza-menu/static/js/main.a59f421a.js",
     "index.html": "/my-pizza-menu/index.html",
     "main.bdbed336.css.map": "/my-pizza-menu/static/css/main.bdbed336.css.map",
-    "main.3ef30fed.js.map": "/my-pizza-menu/static/js/main.3ef30fed.js.map"
+    "main.a59f421a.js.map": "/my-pizza-menu/static/js/main.a59f421a.js.map"
   },
   "entrypoints": [
     "static/css/main.bdbed336.css",
-    "static/js/main.3ef30fed.js"
+    "static/js/main.a59f421a.js"
   ]
 }
