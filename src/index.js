@@ -87,11 +87,11 @@ function Menu() {
 function Pizza({ pizzaObj }) {
   return (
     <li className={pizzaObj.soldOut ? "pizza sold-out" : "pizza"}>
-      <img src={pizzaObj.photoName} alt={pizzaObj.name}></img>
+      <img src={`${process.env.PUBLIC_URL}/${pizzaObj.photoName}`} alt={pizzaObj.name}></img>
       <div>
         <h3>{pizzaObj.name}</h3>
         <p>{pizzaObj.ingredients}</p>
-        <span>{pizzaObj.soldOut ? "SOLD OUT" : pizzaObj.price}</span>
+        <span>{pizzaObj.soldOut ? "SOLD OUT" : `$${pizzaObj.price.toFixed(2)}`}</span>
       </div>
     </li>
   );
